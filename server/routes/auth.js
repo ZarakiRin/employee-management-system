@@ -5,7 +5,7 @@ const jwt = require("jsonwebtoken");
 const { sql, poolPromise } = require("../config/db");
 require("dotenv").config();
 
-// LOGIN
+//login
 router.post("/login", async (req, res) => {
     const { username, password } = req.body;
 

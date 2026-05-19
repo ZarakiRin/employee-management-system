@@ -4,17 +4,17 @@ require("dotenv").config();
 
 const app = express();
 
-// routes
+//routes
 const authRoutes = require("./routes/auth");
 console.log("authRoutes:", authRoutes);
-// middleware
+//middleware
 app.use(cors());
 app.use(express.json());
 
-// API routes
+//api routes
 app.use("/api/auth", authRoutes);
 
-// test route
+//test route
 app.get("/", (req, res) => {
     res.send("EMP API is running");
 });
